@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(240, 240, 240);
+}
+
+#header {
+    background-color: aliceblue;
+    padding: 15px;
+}
+
+#warning {
+    color: red;
+    text-align: center;
+}
+
+#login {
+    font-size: 20px;
+    background-color: gray;
+    color: white;
+}
+
+#exit {
+    font-size: 20px;
+    background-color: white;
+    border:1px solid rgb(167, 167, 167);
+    padding:3px;
+    color: rgb(2, 196, 2);
+}
+
+#catalog {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 5%;
+}
+
+.product {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    gap: 20px;
+}
+
+.product-image {
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 380px;
+}
+
+.product-image .favorite {
+    position: absolute;
+    font-size: 40px;
+    top: 5px;
+    right: 5px;
+}
+
+.product-image .sale {
+    position: absolute;
+    top: 289px;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px;
+    background-color: rgba(227, 5, 5, 1);
+    color: rgba(255, 255, 255, 1);
+    border-radius: 3px;
+}
+
+.product-image .new {
+    position: absolute;
+    top: 335px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    background-color: rgba(68, 216, 16, 1);
+    color: rgba(255, 255, 255, 1);
+    border-radius: 3px;
+}
+
+
+.product-text {
+    width: 100%;
+    height: auto;
+    padding: 14px;
+    line-height: 1.5;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+.name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.description {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 8px;
+}
+
+.rate {
+    font-size: 20px;
+    color: #222;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.new-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+.old-price {
+    font-size: 13px;
+    color: #999;
+    text-decoration: line-through;
+    margin-top: 5px;
+}
+
+.product-text li {
+    margin-left: 10px;
+}
+
+.product-text li:first-child {
+    color: red;
+}
+
+.product-text li:last-child {
+    color: green;
+}
+
+.admin {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.delete {
+    font-size: 15px;
+    padding: 5px;
+    background-color: red;
+    border: 3px solid crimson;
+    color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+.check {
+    font-size: 15px;
+    padding: 5px;
+    background-color: green;
+    border: 3px solid rgb(11, 117, 55);
+    color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+.change {
+    font-size: 15px;
+    padding: 5px;
+    background-color: rgb(201, 137, 1);
+    border: 3px solid rgb(204, 140, 1);
+    color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+#edit{
+    display:none;
+    position: fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(227, 227, 227);
+    width:300px;
+    padding:20px;
+}
+
+input{
+    padding:10px;
+    font-size:18px;
+    margin:5px;
+}
+
+#cbuttons{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+#save, #cancel{
+    padding:15px;
+}
+
+#add {
+    font-size: 20px;
+    background-color: white;
+    border:1px solid rgb(167, 167, 167);
+    padding:10px;
+    margin:10px;
+}

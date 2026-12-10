@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <div id = header>
+        <button id ="login">Admin-Panel</button>
+    </div>
+
+    <div id="catalog">
+        <template id="template">
+            <div class="product">
+                <div class="product-image">
+                    <img src={{image}} alt="{{name}}">
+                    <span class="favorite">♡</span>
+                    <p class="sale">-{{sale}}%</p>
+                    <p class="new">Новинка</p>
+                </div>
+
+                <div class="product-text">
+                    <h3 class="name">{{name}}</h3>
+                    <p class="description">{{description}}</p>
+                    <p class="rate">★★★★★</p>
+
+                    <span class="new-price">
+                        <h2>{{newPrice}}$<span style="font-size:14px">/шт</span></h2>
+                    </span>
+                    <span class="old-price">
+                        <h3>{{oldPrice}}$<span style="font-size:14px">/шт</span></h3>
+                    </span>
+
+                    <ul>
+                        <li>Доставка</li>
+                        <li>В наявності</li>
+                    </ul>
+                </div>
+            </div>
+        </template>
+
+    </div>
+
+
+    <script src="mustache.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
